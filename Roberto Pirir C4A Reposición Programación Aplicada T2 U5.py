@@ -24,7 +24,7 @@ try:#Comprobación de codigo
             print("La suma es: ".format(suma)) #Mostrar la suma del valor
 except:#En caso de errores
     # Manejar el error si el usuario no ingresa un entero válido
-    print("Error: Debe ingresar un número entero válido.")
+    print("Error: Debe ingresar un número entero válido.")#Mostrar mensaje de error
 
         
             
@@ -32,3 +32,4 @@ except:#En caso de errores
         
     
     
+
